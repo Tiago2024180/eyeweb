@@ -9,7 +9,7 @@ huggingface_hub>=0.20.0
 
 # --- Manipulação de Dados ---
 # Pandas para processamento de dados tabulares
-pandas>=2.0.0
+pandas>=3.0.2
 
 # --- Apache Parquet ---
 # PyArrow para leitura/escrita de ficheiros Parquet
